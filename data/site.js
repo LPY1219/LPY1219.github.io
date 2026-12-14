@@ -52,7 +52,9 @@ window.SITE = {
        <strong>data</strong>, <strong>model architecture</strong>, and
        <strong>training recipe</strong> — aiming to build manipulation policies that
        can be genuinely deployed in human everyday life. Recently I am especially
-       focused on <strong>scaling robot foundation model pretraining</strong>.`,
+       focused on <strong>bringing general-purpose foundation models into embodied
+       AI</strong>, such as RUA and transferable robot skills (e.g.,
+       <a href="https://robot-opensauce.github.io/" target="_blank" rel="noopener">OpenSauce</a>).`,
     ],
     // Highlighted "contact me" call-out shown right under the bio. Leave "" to hide.
     contactNote: `If you'd like to discuss research or explore any kind of
@@ -76,6 +78,7 @@ window.SITE = {
   /* ------------------------------- NEWS -----------------------------------*/
   /* Most recent first. `tag` is an optional emoji/short label.              */
   news: [
+    { date: "2026.12", tag: "🎉", html: `We released <a href="https://robot-opensauce.github.io/" target="_blank" rel="noopener"><strong>OpenSauce</strong></a>, turning local robot experience into transferable skills via coding agents. Feedback and skill contributions welcome!` },
     { date: "2026.11", tag: "🎉", html: `<a href="https://robotics.xiaomi.com/xiaomi-robotics-1.html" target="_blank" rel="noopener"><strong>Xiaomi-Robotics-1</strong></a> wins World Internet Conference Leading Science and Technology Award!` },
     { date: "2026.10", tag: "🎉", html: `I was awarded China’s National Scholarship for Doctoral Students!` },
     { date: "2026.09", tag: "🎉", html: `Three papers were accepted by NeurIPS 2026!` },
@@ -90,6 +93,24 @@ window.SITE = {
   /* --------------------------- PUBLICATIONS -------------------------------*/
   /* Newest / most important first. Duplicate a block to add a paper.        */
   publications: [
+    {
+      selected: true,
+      media: "assets/papers/paper_opensauce.png",
+      poster: "",
+      title: "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      authors: ["Peiyan Li", "Tianyi Xia", "Yunfan Lou", "Yutao Wang", "Xiyu Zhu", "et al."],
+      authorsEqual: [],
+      authorsCorresponding: [],
+      venue: "arxiv",
+      year: "2026",
+      award: "",
+      tldr: `OpenSauce lets coding agents distill what one lab learned about a robot task into a readable task skill, paired with a local environment MCP, and adapt it to a different robot with no demonstrations and no training, across sim-to-sim, sim-to-real and real-to-real transfer.`,
+      links: {
+        project: "https://robot-opensauce.github.io/",
+        paper: "https://arxiv.org/abs/2612.17072",
+        bibtex: "https://robot-opensauce.github.io/#bibtex",
+      },
+    },
     {
       selected: true,
       media: "assets/papers/paper_bridgevla++.png",
