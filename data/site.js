@@ -78,7 +78,9 @@ window.SITE = {
   /* ------------------------------- NEWS -----------------------------------*/
   /* Most recent first. `tag` is an optional emoji/short label.              */
   news: [
+    { date: "2026.12", tag: "🎉", html: `Five papers were accepted by ICLR 2027!` },
     { date: "2026.12", tag: "🎉", html: `We released <a href="https://robot-opensauce.github.io/" target="_blank" rel="noopener"><strong>OpenSauce</strong></a>, turning local robot experience into transferable skills via coding agents. Feedback and skill contributions welcome!` },
+    { date: "2026.11", tag: "🎉", html: `One paper was accepted by AAAI 2027!` },
     { date: "2026.11", tag: "🎉", html: `<a href="https://robotics.xiaomi.com/xiaomi-robotics-1.html" target="_blank" rel="noopener"><strong>Xiaomi-Robotics-1</strong></a> wins World Internet Conference Leading Science and Technology Award!` },
     { date: "2026.10", tag: "🎉", html: `I was awarded China’s National Scholarship for Doctoral Students!` },
     { date: "2026.09", tag: "🎉", html: `Three papers were accepted by NeurIPS 2026!` },
