@@ -339,7 +339,7 @@ window.SITE = {
 
   /* ------------------------------ SERVICES --------------------------------*/
   services: [
-    "Reviewer: NeurIPS, ICML, CVPR, ECCV, ICLR, AAAI, ICRA, TMLR, ICPR",
+    "Reviewer: NeurIPS, ICML, CVPR, ECCV, ICLR, AAAI, ICRA, ICPR, TMLR, T-RL",
   ],
 
   /* -------------------------------- MISC ----------------------------------*/
