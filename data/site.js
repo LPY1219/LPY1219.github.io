@@ -78,6 +78,7 @@ window.SITE = {
   /* ------------------------------- NEWS -----------------------------------*/
   /* Most recent first. `tag` is an optional emoji/short label.              */
   news: [
+    { date: "2026.12", tag: "🎤", html: `I was invited to give talks at Prof. Shanghang Zhang’s <a href="https://pkuhmi.com/lab" target="_blank" rel="noopener"><strong>HMI Lab</strong></a> at Peking University and Prof. Fangqiang Ding’s <a href="https://pairslab.github.io/" target="_blank" rel="noopener"><strong>PAIRS Lab</strong></a> at HKUST(GZ).` },
     { date: "2026.12", tag: "🎉", html: `Five papers were accepted by ICLR 2027!` },
     { date: "2026.12", tag: "🎉", html: `We released <a href="https://robot-opensauce.github.io/" target="_blank" rel="noopener"><strong>OpenSauce</strong></a>, turning local robot experience into transferable skills via coding agents. Feedback and skill contributions welcome!` },
     { date: "2026.11", tag: "🎉", html: `One paper was accepted by AAAI 2027!` },
